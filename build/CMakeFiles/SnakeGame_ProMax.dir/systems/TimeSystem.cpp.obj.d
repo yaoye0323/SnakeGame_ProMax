@@ -1,0 +1,34 @@
+CMakeFiles/SnakeGame_ProMax.dir/systems/TimeSystem.cpp.obj: \
+ C:\Users\32523\Desktop\SnakeGame_ProMax\systems\TimeSystem.cpp \
+ C:/Users/32523/Desktop/SnakeGame_ProMax/include/TimeSystem.h \
+ D:/mingw64/include/c++/13.1.0/chrono \
+ D:/mingw64/include/c++/13.1.0/bits/requires_hosted.h \
+ D:/mingw64/include/c++/13.1.0/x86_64-w64-mingw32/bits/c++config.h \
+ D:/mingw64/include/c++/13.1.0/x86_64-w64-mingw32/bits/os_defines.h \
+ D:/mingw64/include/c++/13.1.0/x86_64-w64-mingw32/bits/cpu_defines.h \
+ D:/mingw64/include/c++/13.1.0/pstl/pstl_config.h \
+ D:/mingw64/include/c++/13.1.0/bits/chrono.h \
+ D:/mingw64/include/c++/13.1.0/ratio \
+ D:/mingw64/include/c++/13.1.0/type_traits \
+ D:/mingw64/include/c++/13.1.0/cstdint \
+ D:/mingw64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/stdint.h \
+ D:/mingw64/x86_64-w64-mingw32/include/stdint.h \
+ D:/mingw64/x86_64-w64-mingw32/include/crtdefs.h \
+ D:/mingw64/x86_64-w64-mingw32/include/corecrt.h \
+ D:/mingw64/x86_64-w64-mingw32/include/_mingw.h \
+ D:/mingw64/x86_64-w64-mingw32/include/_mingw_mac.h \
+ D:/mingw64/x86_64-w64-mingw32/include/_mingw_secapi.h \
+ D:/mingw64/x86_64-w64-mingw32/include/vadefs.h \
+ D:/mingw64/x86_64-w64-mingw32/include/sdks/_mingw_ddk.h \
+ D:/mingw64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/stddef.h \
+ D:/mingw64/x86_64-w64-mingw32/include/stddef.h \
+ D:/mingw64/include/c++/13.1.0/limits D:/mingw64/include/c++/13.1.0/ctime \
+ D:/mingw64/x86_64-w64-mingw32/include/time.h \
+ D:/mingw64/x86_64-w64-mingw32/include/sys/timeb.h \
+ D:/mingw64/x86_64-w64-mingw32/include/sec_api/sys/timeb_s.h \
+ D:/mingw64/x86_64-w64-mingw32/include/_timeval.h \
+ D:/mingw64/x86_64-w64-mingw32/include/pthread_time.h \
+ D:/mingw64/include/c++/13.1.0/bits/parse_numbers.h \
+ D:/mingw64/include/c++/13.1.0/ext/numeric_traits.h \
+ D:/mingw64/include/c++/13.1.0/bits/cpp_type_traits.h \
+ D:/mingw64/include/c++/13.1.0/ext/type_traits.h

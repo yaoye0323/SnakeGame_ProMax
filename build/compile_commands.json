@@ -1,0 +1,62 @@
+[
+{
+  "directory": "C:/Users/32523/Desktop/SnakeGame_ProMax/build",
+  "command": "D:\\mingw64\\bin\\g++.exe  @CMakeFiles/SnakeGame_ProMax.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\SnakeGame_ProMax.dir\\core\\GameLoop.cpp.obj -c C:\\Users\\32523\\Desktop\\SnakeGame_ProMax\\core\\GameLoop.cpp",
+  "file": "C:/Users/32523/Desktop/SnakeGame_ProMax/core/GameLoop.cpp",
+  "output": "CMakeFiles/SnakeGame_ProMax.dir/core/GameLoop.cpp.obj"
+},
+{
+  "directory": "C:/Users/32523/Desktop/SnakeGame_ProMax/build",
+  "command": "D:\\mingw64\\bin\\g++.exe  @CMakeFiles/SnakeGame_ProMax.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\SnakeGame_ProMax.dir\\core\\StateMachine.cpp.obj -c C:\\Users\\32523\\Desktop\\SnakeGame_ProMax\\core\\StateMachine.cpp",
+  "file": "C:/Users/32523/Desktop/SnakeGame_ProMax/core/StateMachine.cpp",
+  "output": "CMakeFiles/SnakeGame_ProMax.dir/core/StateMachine.cpp.obj"
+},
+{
+  "directory": "C:/Users/32523/Desktop/SnakeGame_ProMax/build",
+  "command": "D:\\mingw64\\bin\\g++.exe  @CMakeFiles/SnakeGame_ProMax.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\SnakeGame_ProMax.dir\\gameplay\\Food.cpp.obj -c C:\\Users\\32523\\Desktop\\SnakeGame_ProMax\\gameplay\\Food.cpp",
+  "file": "C:/Users/32523/Desktop/SnakeGame_ProMax/gameplay/Food.cpp",
+  "output": "CMakeFiles/SnakeGame_ProMax.dir/gameplay/Food.cpp.obj"
+},
+{
+  "directory": "C:/Users/32523/Desktop/SnakeGame_ProMax/build",
+  "command": "D:\\mingw64\\bin\\g++.exe  @CMakeFiles/SnakeGame_ProMax.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\SnakeGame_ProMax.dir\\gameplay\\LevelSystem.cpp.obj -c C:\\Users\\32523\\Desktop\\SnakeGame_ProMax\\gameplay\\LevelSystem.cpp",
+  "file": "C:/Users/32523/Desktop/SnakeGame_ProMax/gameplay/LevelSystem.cpp",
+  "output": "CMakeFiles/SnakeGame_ProMax.dir/gameplay/LevelSystem.cpp.obj"
+},
+{
+  "directory": "C:/Users/32523/Desktop/SnakeGame_ProMax/build",
+  "command": "D:\\mingw64\\bin\\g++.exe  @CMakeFiles/SnakeGame_ProMax.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\SnakeGame_ProMax.dir\\gameplay\\Snake.cpp.obj -c C:\\Users\\32523\\Desktop\\SnakeGame_ProMax\\gameplay\\Snake.cpp",
+  "file": "C:/Users/32523/Desktop/SnakeGame_ProMax/gameplay/Snake.cpp",
+  "output": "CMakeFiles/SnakeGame_ProMax.dir/gameplay/Snake.cpp.obj"
+},
+{
+  "directory": "C:/Users/32523/Desktop/SnakeGame_ProMax/build",
+  "command": "D:\\mingw64\\bin\\g++.exe  @CMakeFiles/SnakeGame_ProMax.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\SnakeGame_ProMax.dir\\main.cpp.obj -c C:\\Users\\32523\\Desktop\\SnakeGame_ProMax\\main.cpp",
+  "file": "C:/Users/32523/Desktop/SnakeGame_ProMax/main.cpp",
+  "output": "CMakeFiles/SnakeGame_ProMax.dir/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/32523/Desktop/SnakeGame_ProMax/build",
+  "command": "D:\\mingw64\\bin\\g++.exe  @CMakeFiles/SnakeGame_ProMax.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\SnakeGame_ProMax.dir\\persistence\\SaveSystem.cpp.obj -c C:\\Users\\32523\\Desktop\\SnakeGame_ProMax\\persistence\\SaveSystem.cpp",
+  "file": "C:/Users/32523/Desktop/SnakeGame_ProMax/persistence/SaveSystem.cpp",
+  "output": "CMakeFiles/SnakeGame_ProMax.dir/persistence/SaveSystem.cpp.obj"
+},
+{
+  "directory": "C:/Users/32523/Desktop/SnakeGame_ProMax/build",
+  "command": "D:\\mingw64\\bin\\g++.exe  @CMakeFiles/SnakeGame_ProMax.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\SnakeGame_ProMax.dir\\systems\\InputSystem.cpp.obj -c C:\\Users\\32523\\Desktop\\SnakeGame_ProMax\\systems\\InputSystem.cpp",
+  "file": "C:/Users/32523/Desktop/SnakeGame_ProMax/systems/InputSystem.cpp",
+  "output": "CMakeFiles/SnakeGame_ProMax.dir/systems/InputSystem.cpp.obj"
+},
+{
+  "directory": "C:/Users/32523/Desktop/SnakeGame_ProMax/build",
+  "command": "D:\\mingw64\\bin\\g++.exe  @CMakeFiles/SnakeGame_ProMax.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\SnakeGame_ProMax.dir\\systems\\RenderSystem.cpp.obj -c C:\\Users\\32523\\Desktop\\SnakeGame_ProMax\\systems\\RenderSystem.cpp",
+  "file": "C:/Users/32523/Desktop/SnakeGame_ProMax/systems/RenderSystem.cpp",
+  "output": "CMakeFiles/SnakeGame_ProMax.dir/systems/RenderSystem.cpp.obj"
+},
+{
+  "directory": "C:/Users/32523/Desktop/SnakeGame_ProMax/build",
+  "command": "D:\\mingw64\\bin\\g++.exe  @CMakeFiles/SnakeGame_ProMax.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\SnakeGame_ProMax.dir\\systems\\TimeSystem.cpp.obj -c C:\\Users\\32523\\Desktop\\SnakeGame_ProMax\\systems\\TimeSystem.cpp",
+  "file": "C:/Users/32523/Desktop/SnakeGame_ProMax/systems/TimeSystem.cpp",
+  "output": "CMakeFiles/SnakeGame_ProMax.dir/systems/TimeSystem.cpp.obj"
+}
+]

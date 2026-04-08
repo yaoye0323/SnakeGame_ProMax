@@ -1,0 +1,3 @@
+C:/Users/32523/Desktop/SnakeGame_ProMax/build/CMakeFiles/SnakeGame_ProMax.dir
+C:/Users/32523/Desktop/SnakeGame_ProMax/build/CMakeFiles/edit_cache.dir
+C:/Users/32523/Desktop/SnakeGame_ProMax/build/CMakeFiles/rebuild_cache.dir
